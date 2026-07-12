@@ -1,4 +1,4 @@
-# Goodreads Book Market Analysis
+# Goodreads Book Market Analysis [ENG]
 Power BI dashboard analyzing the global literary market using Goodreads 
 data sourced from the University of California San Diego (UCSD). The 
 analysis centers around patterns and behaviours found across different 
@@ -49,3 +49,62 @@ turn their 5 stars percentage is the lowest across genres.
 <img width="1133" height="642" alt="ReviewsAndRatingsVsPopularity" src="https://github.com/user-attachments/assets/ada33059-6f25-42f8-9754-3b8f469e952d" />
 <img width="1123" height="633" alt="Unagrupated" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
 
+# Análisis del Mercado Literario en Goodreads [ESP]
+Dashboard de Power BI que analiza el mercado literario global 
+usando datos de Goodreads obtenidos de la Universidad de 
+California San Diego (UCSD). El análisis se centra en patrones 
+y comportamientos de lectores según género literario. 
+Construido con Power BI, medidas DAX y un modelo de datos 
+en estrella.
+
+**Link:** [goodreads-book-market-analysis](https://1drv.ms/u/c/e45391d01d0d75a4/IQAl1xzcDDZSQLM3s8in7mRYAY9cyZGyqJ2dZpJSgpe2VEw?e=cECcQb)
+
+## Herramientas
+Power BI · Modelo estrella · Medidas DAX
+
+## Hallazgos principales
+
+**La Ficción domina en volumen, pero no en calidad**
+Ficción lidera con 484M de ratings totales, casi el doble del 
+segundo género (Young-Adult con 292M). Sin embargo, el volumen 
+no se correlaciona con promedios más altos. Las comunidades más 
+pequeñas y cohesionadas tienden a valorar de forma más 
+consistente y con puntajes más altos.
+
+**Los libros infantiles muestran un patrón de polarización único**
+A pesar de tener altos conteos de ratings, los libros infantiles 
+presentan el ratio de polarización más alto del dataset, 
+explicado principalmente por un 45,46% de reseñas de 5 estrellas. 
+el porcentaje más alto del dataset, seguido por Cómics (42,06%), 
+Juvenil (41,73%) y Romance (40,23%). Notablemente, la 
+probabilidad de que un lector de infantil escriba una reseña es muy baja, 
+lo que sugiere que padres y lectores jóvenes valoran pero 
+raramente escriben.
+
+**Las comunidades lectoras más pequeñas interactúan 
+principalmente a través de ratings**
+Géneros como Poesía y Ficción Histórica muestran volúmenes 
+totales menores pero tasas de interacción relativamente más 
+altas por lector. Lo inverso ocurre con las reseñas escritas: 
+las audiencias más grandes y casuales valoran sin escribir, 
+mientras que las comunidades de nicho tienden a hacer ambas cosas.
+
+**Las redes sociales amplifican ciertos géneros 
+desproporcionadamente**
+El dataset refleja los patrones de engagement de Goodreads, 
+que se inclinan hacia géneros con mayor visibilidad social 
+(Juvenil, Romance, Fantasía). Esto significa que los datos 
+son más representativos del comportamiento lector online que 
+del mercado editorial completo. lo cual debe considerarse para 
+decisiones de catálogo y marketing.
+
+**Los lectores de Poesía son los más difíciles de impresionar**
+Poesía muestra el ratio de polarización más bajo entre todos 
+los géneros; sin embargo, su porcentaje de 1 estrella es superior 
+al promedio y, en consecuencia, su porcentaje de 5 estrellas 
+es el más bajo de todos los géneros.
+
+## Capturas
+<img width="1132" height="633" alt="Overview" src="https://github.com/user-attachments/assets/3e546171-1827-42ec-95d4-3b185a08380d" />
+<img width="1133" height="642" alt="ReviewsAndRatingsVsPopularity" src="https://github.com/user-attachments/assets/ada33059-6f25-42f8-9754-3b8f469e952d" />
+<img width="1123" height="633" alt="Unagrupated" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
