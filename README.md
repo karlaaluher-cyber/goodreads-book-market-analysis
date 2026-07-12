@@ -110,5 +110,3 @@ es el más bajo de todos los géneros.
 <img width="1132" height="633" alt="Overview" src="https://github.com/user-attachments/assets/3e546171-1827-42ec-95d4-3b185a08380d" />
 <img width="1133" height="642" alt="ReviewsAndRatingsVsPopularity" src="https://github.com/user-attachments/assets/ada33059-6f25-42f8-9754-3b8f469e952d" />
 <img width="1123" height="633" alt="Ungrouped" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
-
-<iframe src="https://usachcl-my.sharepoint.com/personal/karla_lucero_usach_cl/_layouts/15/embed.aspx?UniqueId=5af60607-44ef-4436-8c92-4c9935d8f191" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="goodreads-book-market-analysis"></iframe>
