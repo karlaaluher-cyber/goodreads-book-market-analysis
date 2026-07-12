@@ -1,5 +1,11 @@
 # Goodreads Book Market Analysis
-Power BI dashboard analyzing the global literary market using Goodreads data sourced from the University of California San Diego (UCSD). The analysis centers around patterns and behaviours found across different genre readers. Built with Power BI, DAX measures and a star schema data model.
+Power BI dashboard analyzing the global literary market using Goodreads 
+data sourced from the University of California San Diego (UCSD). The 
+analysis centers around patterns and behaviours found across different 
+genre readers. Built with Power BI, DAX measures and a star schema data 
+model.
+
+**Link:** [goodreads-book-market-analysis](https://usachcl-my.sharepoint.com/:u:/g/personal/karla_lucero_usach_cl/IQAHBvZa70Q2RIySTJk12PGRAddpdbeqfghkGwqUSgB7Bgs?e=NZbwRc)
 
 ## Tools
 Power BI · Modelo estrella · Medidas DAX
