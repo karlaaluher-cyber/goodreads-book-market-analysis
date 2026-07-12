@@ -5,7 +5,7 @@ analysis centers around patterns and behaviours found across different
 genre readers. Built with Power BI, DAX measures and a star schema data 
 model.
 
-**Link:** [goodreads-book-market-analysis](https://usachcl-my.sharepoint.com/:u:/g/personal/karla_lucero_usach_cl/IQAHBvZa70Q2RIySTJk12PGRAddpdbeqfghkGwqUSgB7Bgs?e=NZbwRc)
+**Link:** [goodreads-book-market-analysis](https://1drv.ms/u/c/e45391d01d0d75a4/IQAl1xzcDDZSQLM3s8in7mRYAY9cyZGyqJ2dZpJSgpe2VEw?e=cECcQb)
 
 ## Tools
 Power BI · Modelo estrella · Medidas DAX
