@@ -6,6 +6,7 @@ genre readers. Built with Power BI, DAX measures and a star schema data
 model.
 
 **Link:** [goodreads-book-market-analysis](https://1drv.ms/u/c/e45391d01d0d75a4/IQAl1xzcDDZSQLM3s8in7mRYAY9cyZGyqJ2dZpJSgpe2VEw?e=cECcQb)
+**Sample:** [Watch a sample here](https://youtu.be/eksB7GtKyjQ)
 
 ## Tools
 Power BI · Modelo estrella · Medidas DAX
@@ -47,7 +48,7 @@ turn their 5 stars percentage is the lowest across genres.
 ## Screenshots
 <img width="1132" height="633" alt="Overview" src="https://github.com/user-attachments/assets/3e546171-1827-42ec-95d4-3b185a08380d" />
 <img width="1133" height="642" alt="ReviewsAndRatingsVsPopularity" src="https://github.com/user-attachments/assets/ada33059-6f25-42f8-9754-3b8f469e952d" />
-<img width="1123" height="633" alt="Unagrupated" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
+<img width="1123" height="633" alt="Ungrouped" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
 
 # Análisis del Mercado Literario en Goodreads [ESP]
 Dashboard de Power BI que analiza el mercado literario global 
@@ -58,6 +59,7 @@ Construido con Power BI, medidas DAX y un modelo de datos
 en estrella.
 
 **Link:** [goodreads-book-market-analysis](https://1drv.ms/u/c/e45391d01d0d75a4/IQAl1xzcDDZSQLM3s8in7mRYAY9cyZGyqJ2dZpJSgpe2VEw?e=cECcQb)
+**Muestra:** [Puedes ver una muestra aquí](https://youtu.be/eksB7GtKyjQ)
 
 ## Herramientas
 Power BI · Modelo estrella · Medidas DAX
@@ -107,4 +109,6 @@ es el más bajo de todos los géneros.
 ## Capturas
 <img width="1132" height="633" alt="Overview" src="https://github.com/user-attachments/assets/3e546171-1827-42ec-95d4-3b185a08380d" />
 <img width="1133" height="642" alt="ReviewsAndRatingsVsPopularity" src="https://github.com/user-attachments/assets/ada33059-6f25-42f8-9754-3b8f469e952d" />
-<img width="1123" height="633" alt="Unagrupated" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
+<img width="1123" height="633" alt="Ungrouped" src="https://github.com/user-attachments/assets/42c48188-ef1c-4682-971b-5ea1e926160b" />
+
+<iframe src="https://usachcl-my.sharepoint.com/personal/karla_lucero_usach_cl/_layouts/15/embed.aspx?UniqueId=5af60607-44ef-4436-8c92-4c9935d8f191" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="goodreads-book-market-analysis"></iframe>
