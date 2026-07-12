@@ -6,7 +6,8 @@ genre readers. Built with Power BI, DAX measures and a star schema data
 model.
 
 **Link:** [goodreads-book-market-analysis](https://1drv.ms/u/c/e45391d01d0d75a4/IQAl1xzcDDZSQLM3s8in7mRYAY9cyZGyqJ2dZpJSgpe2VEw?e=cECcQb)
-**Sample:** [Watch a sample here](https://youtu.be/eksB7GtKyjQ)
+
+**Sample:** [Watch a sample here](https://youtu.be/DgaP5Do5zh4)
 
 ## Tools
 Power BI · Modelo estrella · Medidas DAX
@@ -21,11 +22,11 @@ more consistently and with higher scores.
 
 **Children's books show a unique polarization pattern**
 Despite high rating counts, Children's books present the highest 
-polarization ratio in the dataset, mostly due to a 45.46% 5 stars 
+polarization ratio in the dataset, mostly due to a 45.46% of 5 stars 
 reviews, the highest percentage in the dataset followed by comic 
-(42.06 %), young adult (41.73%) and romance (40.23%). Notably, review
-probability is very low, suggesting that parents and young readers 
-rate but rarely write.
+(42.06 %), young adult (41.73%) and romance (40.23%). In addition, 
+review probability is very low, suggesting that parents and young 
+readers rate but rarely write.
 
 **Smaller reader communities engage mostly through ratings**
 Genres like Poetry and Historical Fiction show lower total volumes 
@@ -59,7 +60,8 @@ Construido con Power BI, medidas DAX y un modelo de datos
 en estrella.
 
 **Link:** [goodreads-book-market-analysis](https://1drv.ms/u/c/e45391d01d0d75a4/IQAl1xzcDDZSQLM3s8in7mRYAY9cyZGyqJ2dZpJSgpe2VEw?e=cECcQb)
-**Muestra:** [Puedes ver una muestra aquí](https://youtu.be/eksB7GtKyjQ)
+
+**Muestra:** [Puedes ver una muestra aquí](https://youtu.be/DgaP5Do5zh4)
 
 ## Herramientas
 Power BI · Modelo estrella · Medidas DAX
@@ -76,7 +78,7 @@ consistente y con puntajes más altos.
 **Los libros infantiles muestran un patrón de polarización único**
 A pesar de tener altos conteos de ratings, los libros infantiles 
 presentan el ratio de polarización más alto del dataset, 
-explicado principalmente por un 45,46% de reseñas de 5 estrellas. 
+explicado principalmente por un 45,46% de reseñas de 5 estrellas, 
 el porcentaje más alto del dataset, seguido por Cómics (42,06%), 
 Juvenil (41,73%) y Romance (40,23%). Notablemente, la 
 probabilidad de que un lector de infantil escriba una reseña es muy baja, 
